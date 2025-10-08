@@ -1,0 +1,4 @@
+const hello=function hell_fun(){
+  return <h1>Hello World</h1>
+}
+export default hello;
